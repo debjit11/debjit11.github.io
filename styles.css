@@ -17,7 +17,6 @@
   font-display: swap;
   src: url("assets/fonts/dm-sans.woff2") format("woff2");
 }
-
 @font-face {
   font-family: "JetBrains Mono";
   font-style: normal;
